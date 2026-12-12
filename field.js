@@ -10,7 +10,9 @@
   /* ── reveal ─────────────────────────────────────────────── */
 
   const targets = Array.from(document.querySelectorAll(
-    '.section-head, .card-row > li, .timeline-list > li, .panel, .kpis, .win-row > li, .passport'
+    '.section-head, .drift > li, .principles > li, .system, .system-path, ' +
+    '.compare, .ladder > li, .caveat, .how-grid > div, .views > li, ' +
+    '.card-row > li, .trust, .close-actions'
   ));
 
   targets.forEach((el) => {
@@ -79,6 +81,9 @@
       x: ((event.clientX - r.left) / r.width - 0.5) * 2,
       y: ((event.clientY - r.top) / r.height - 0.5) * 2,
     };
+    /* the specular highlight tracks the cursor: the same glass, one more degree */
+    rig.style.setProperty('--sx', `${((pointer.x + 1) / 2) * 100}%`);
+    rig.style.setProperty('--sy', `${((pointer.y + 1) / 2) * 100}%`);
     target.ry = REST.ry + pointer.x * 3.4;
     target.rx = REST.rx - pointer.y * 2.4 + (target.rx - REST.rx) * 0;
     kick();
@@ -91,6 +96,8 @@
   const paintNav = () => {
     const y = window.scrollY || window.pageYOffset;
     nav?.classList.toggle('is-scrolled', y > 12);
+    /* the hero has no nav entry — at the top nothing should read as current */
+    if (y < 120) links.forEach((a) => a.classList.remove('is-current'));
     if (still()) return;
     const heroBottom = stage.getBoundingClientRect().bottom;
     const t = Math.max(0, Math.min(1, (window.innerHeight - heroBottom) / (window.innerHeight * 0.8)));
@@ -126,6 +133,39 @@
   });
 
   paintNav();
+
+  /* ── the four layers: one stack, four panels ───────────── */
+
+  const tabs = Array.from(document.querySelectorAll('.layer[role="tab"]'));
+
+  const selectLayer = (tab, moveFocus) => {
+    if (!tab) return;
+    tabs.forEach((t) => {
+      const on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      const panel = document.getElementById(t.getAttribute('aria-controls'));
+      if (panel) panel.hidden = !on;
+    });
+    if (moveFocus) tab.focus();
+  };
+
+  tabs.forEach((tab) => {
+    tab.tabIndex = tab.getAttribute('aria-selected') === 'true' ? 0 : -1;
+    tab.addEventListener('click', () => selectLayer(tab));
+    tab.addEventListener('keydown', (event) => {
+      const i = tabs.indexOf(tab);
+      const last = tabs.length - 1;
+      let next = null;
+      if (event.key === 'ArrowDown' || event.key === 'ArrowRight') next = tabs[i === last ? 0 : i + 1];
+      else if (event.key === 'ArrowUp' || event.key === 'ArrowLeft') next = tabs[i === 0 ? last : i - 1];
+      else if (event.key === 'Home') next = tabs[0];
+      else if (event.key === 'End') next = tabs[last];
+      if (!next) return;
+      event.preventDefault();
+      selectLayer(next, true);
+    });
+  });
 
   /* ── the one real decision on the page ─────────────────── */
 

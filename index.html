@@ -35,7 +35,7 @@
         <a href="#where">工作空间</a>
         <a href="#who">接入</a>
       </nav>
-      <a class="lang" href="en/" hreflang="en" lang="en">EN</a>
+      <a class="lang" href="en/index.html" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
       <a class="btn btn--ghost btn--sm" href="#close">开始使用</a>
     </header>
 
@@ -44,8 +44,8 @@
       <!-- ─────────── A · 首屏 ─────────── -->
       <section class="hero" id="top">
         <p class="eyebrow">GSC · Global Shared Context</p>
-        <h1 class="hero-title">让 Context，<br>成为一种基础设施。</h1>
-        <p class="hero-sub">信息不该困在对话、工具和 Agent 里。<br>GSC 把它们组织成一层共享的 Context Foundation。</p>
+        <h1 class="hero-title">让 Context, <br>成为一种基础设施。</h1>
+        <p class="hero-sub">把散落在对话、工具与 Agent 里的信息，组织成一层共享的 Context Foundation。</p>
         <div class="hero-actions">
           <a class="btn btn--solid" href="#close">开始使用 <span aria-hidden="true">→</span></a>
           <a class="btn btn--ghost" href="#how">了解它如何运作</a>
@@ -92,19 +92,16 @@
 
         <ol class="drift">
           <li>
-            <span class="drift-i mono">01</span>
-            <span class="drift-n">第一次 · First Session</span>
-            <p class="drift-d">一个决定被做出。</p>
+            <span class="drift-n">第一次 · 一个决定被做出</span>
+            <p class="drift-d">决定留下了，理由没有。</p>
           </li>
           <li>
-            <span class="drift-i mono">02</span>
-            <span class="drift-n">换了个工具 · Another Tool</span>
-            <p class="drift-d">同一件事，又要重新解释一遍。</p>
+            <span class="drift-n">换了个工具 · 同一件事</span>
+            <p class="drift-d">又要从头解释一遍。</p>
           </li>
           <li class="is-lost">
-            <span class="drift-i mono">03</span>
-            <span class="drift-n">更久之后 · Later</span>
-            <p class="drift-d">当初的理由，已经找不到了。</p>
+            <span class="drift-n">更久之后 · 当初的上下文</span>
+            <p class="drift-d">已经找不到了。</p>
           </li>
         </ol>
 
@@ -123,16 +120,19 @@
             <span class="pr-i mono">01</span>
             <p class="pr-en">Persistent</p>
             <h3 class="pr-t">持续存在</h3>
+            <p class="pr-d">对话结束了，它还在。下次不必先复盘。</p>
           </li>
           <li>
             <span class="pr-i mono">02</span>
             <p class="pr-en">Structured</p>
             <h3 class="pr-t">有组织的结构</h3>
+            <p class="pr-d">不是一堆文件，是能被引用、追溯、重组的关系。</p>
           </li>
           <li>
             <span class="pr-i mono">03</span>
             <p class="pr-en">Shared</p>
             <h3 class="pr-t">跨系统共享</h3>
+            <p class="pr-d">一次记录，在你和每个 Agent 之间保持一致。</p>
           </li>
         </ul>
       </section>
@@ -145,7 +145,7 @@
         </header>
 
 
-        <p class="system-path mono">Information <i aria-hidden="true">→</i> Context Foundation <i aria-hidden="true">→</i> Personal Model <i aria-hidden="true">→</i> <b>Shared Intelligence</b></p>
+        <p class="system-path mono"><span>Information</span><i aria-hidden="true"></i><span>Context Foundation</span><i aria-hidden="true"></i><span>Personal Model</span><i aria-hidden="true"></i><b>Shared Intelligence</b></p>
 
         <div class="system" id="system">
           <div class="stack-col">
@@ -174,7 +174,7 @@
               </button>
             </div>
           </div>
-          <p class="stack-foot mono">一层共享的基础，不是又一个孤立的数据库 · 概念示意</p>
+          <p class="stack-foot">一层共享的基础，不是又一个孤立的数据库 · 概念示意</p>
           </div>
 
           <div class="layer-deck">
@@ -220,18 +220,20 @@
         <div class="compare">
           <div class="cmp cmp--without">
             <p class="cmp-k mono">Without GSC</p>
+            <p class="ech-cap">各自的 Context Window</p>
             <ul class="ech">
-              <li><span class="ech-n mono">A</span>自己的 Context Window</li>
-              <li><span class="ech-n mono">B</span>自己的 Context Window</li>
-              <li><span class="ech-n mono">C</span>自己的 Context Window</li>
+              <li><span class="ech-n mono">A</span></li>
+              <li><span class="ech-n mono">B</span></li>
+              <li><span class="ech-n mono">C</span></li>
             </ul>
-            <p class="cmp-d">各自的信息、各自的记忆。能力不弱，但很难攒下来。</p>
+            <p class="cmp-d">能力不弱，但谁也攒不下东西。</p>
           </div>
 
           <div class="cmp-arrow mono" aria-hidden="true">→</div>
 
           <div class="cmp cmp--with">
             <p class="cmp-k mono">With GSC</p>
+            <p class="ech-cap">共享同一层</p>
             <ul class="ech ech--joined">
               <li><span class="ech-n mono">A</span></li>
               <li><span class="ech-n mono">B</span></li>
@@ -239,7 +241,7 @@
             </ul>
             <p class="cmp-base">Context Foundation</p>
             <p class="cmp-props mono">Persistent · Structured · Connected · Accessible</p>
-            <p class="cmp-d">建立在同一层会持续积累的 Context 上。</p>
+            <p class="cmp-d">同一层会持续积累的 Context，用一次就厚一点。</p>
           </div>
         </div>
 
@@ -291,14 +293,17 @@
               <li>
                 <span class="mono">01 — Capture</span>
                 <h3>引入信息</h3>
+                <p>从你已经在用的地方，把材料带进来。原文不动。</p>
               </li>
               <li>
                 <span class="mono">02 — Organize</span>
                 <h3>组织 Context</h3>
+                <p>按主题聚到一起，并记下材料之间的关系和出处。</p>
               </li>
               <li>
                 <span class="mono">03 — Retrieve &amp; Share</span>
                 <h3>按需取用并共享</h3>
+                <p>在权限范围内，让每个 Agent 读到同一份 Context。</p>
               </li>
             </ol>
           </div>
@@ -333,20 +338,20 @@
               <span class="shot-chrome" aria-hidden="true"><i></i><i></i><i></i><span class="mono">contexts</span></span>
               <img src="assets/product/01-clusters.jpg" alt="Contexts 视图：按项目分组的 Context 卡片" width="1920" height="1270">
             </button>
-            <p class="view-cap mono">Context Overview</p>
             <h3 class="view-t">Contexts</h3>
+            <p class="view-d">按项目聚在一起，一眼看到哪些在推进、哪些在等你拍板。</p>
           </li>
           <li class="view">
             <button type="button" class="shot" data-src="assets/product/02-overview.png" aria-label="放大：Sources">
               <span class="shot-chrome" aria-hidden="true"><i></i><i></i><i></i><span class="mono">overview</span></span>
               <img src="assets/product/02-overview.png" alt="工作空间总览：入口、最近材料与待确认项" width="2068" height="1366">
             </button>
-            <p class="view-cap mono">Source Explorer</p>
             <h3 class="view-t">Sources</h3>
+            <p class="view-d">每份材料都留着出处，被谁引用过、改动过哪天，都查得到。</p>
           </li>
           <li class="view">
             <div class="mini" aria-hidden="true">
-              <p class="mini-k mono">Personal Model · 示意</p>
+              <span class="mini-bar"><i></i><i></i><i></i></span>
               <ul>
                 <li><span>目标</span><b>把 GSC 做成基础设施</b></li>
                 <li><span>偏好</span><b>先看依据，再看结论</b></li>
@@ -354,12 +359,12 @@
                 <li><span>依据</span><b>每条都能回到原文</b></li>
               </ul>
             </div>
-            <p class="view-cap mono">Personal Model</p>
             <h3 class="view-t">Personal Model</h3>
+            <p class="view-d">不是预设标签，是长期攒出来、并且允许你改的理解。</p>
           </li>
           <li class="view">
             <div class="mini" aria-hidden="true">
-              <p class="mini-k mono">Agent Access · 示意</p>
+              <span class="mini-bar"><i></i><i></i><i></i></span>
               <ul>
                 <li><span>Codex</span><b>读 5 个 Context · 可提提案</b></li>
                 <li><span>opencode</span><b>读 2 个 Context</b></li>
@@ -367,8 +372,8 @@
                 <li><span>待接入</span><b>新 Agent 走同一份配置</b></li>
               </ul>
             </div>
-            <p class="view-cap mono">Agent Access</p>
             <h3 class="view-t">Agents &amp; Access</h3>
+            <p class="view-d">谁能读、能读多少、能不能写，一条配置说清楚。</p>
           </li>
         </ul>
       </section>
